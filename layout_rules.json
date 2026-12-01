@@ -1,0 +1,28 @@
+{
+  "grid": {
+    "x0": 25,
+    "y0": 2,
+    "colW": 115,
+    "rowH": 147,
+    "rows": 9,
+    "gapCols": 1
+  },
+  "groups": [
+    {
+      "name": "系统",
+      "patterns": ["^(此电脑|回收站|网络|控制面板)$"]
+    },
+    {
+      "name": "浏览器",
+      "patterns": ["Edge", "Chrome", "Firefox"]
+    },
+    {
+      "name": "开发",
+      "patterns": ["Visual Studio", "VS Code", "Terminal", "PowerShell"]
+    },
+    {
+      "name": "其他",
+      "patterns": []
+    }
+  ]
+}
